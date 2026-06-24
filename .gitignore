@@ -1,0 +1,14 @@
+# OS files
+Thumbs.db
+.DS_Store
+Desktop.ini
+
+# IDE
+.vscode/
+.idea/
+*.sublime-*
+*.swp
+
+# Project
+node_modules/
+*.log
